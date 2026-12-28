@@ -1,0 +1,15 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  harness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run synthetic amendmentregistry harness
+        run: |
+          python3 evidence/2026-12-27-amendmentregistry/harness/model.py | tee /tmp/harness.out
+          grep -Fx "passed 54/54" /tmp/harness.out
+          grep -Fx "digest sha256:0aca5dfc59115a1948715064b56d4002620b0e7124ff5c42b5d20f3617e6334b" /tmp/harness.out
+      - name: Verify manifest
+        working-directory: evidence/2026-12-27-amendmentregistry
+        run: sha256sum -c MANIFEST.sha256
