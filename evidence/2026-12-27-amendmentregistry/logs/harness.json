@@ -1,0 +1,225 @@
+{
+  "digest_sha256": "0aca5dfc59115a1948715064b56d4002620b0e7124ff5c42b5d20f3617e6334b",
+  "executes_postfiatd": false,
+  "harness": "synthetic-stdlib-model",
+  "passed": 54,
+  "results": [
+    {
+      "case": "census-total-107",
+      "pass": true
+    },
+    {
+      "case": "census-kinds-sum",
+      "pass": true
+    },
+    {
+      "case": "census-supported-map-101",
+      "pass": true
+    },
+    {
+      "case": "census-up-down-sum-supported",
+      "pass": true
+    },
+    {
+      "case": "census-down-includes-obsolete-retired",
+      "pass": true
+    },
+    {
+      "case": "census-all-classes-sum",
+      "pass": true
+    },
+    {
+      "case": "census-all-retired-obsolete-plus-retire",
+      "pass": true
+    },
+    {
+      "case": "census-unsupported-list-six",
+      "pass": true
+    },
+    {
+      "case": "census-obsolete-list-four",
+      "pass": true
+    },
+    {
+      "case": "census-retired-list-sixteen",
+      "pass": true
+    },
+    {
+      "case": "fix-name-prefixed",
+      "pass": true
+    },
+    {
+      "case": "feature-name-bare",
+      "pass": true
+    },
+    {
+      "case": "retire-name-bare-even-fixlike",
+      "pass": true
+    },
+    {
+      "case": "id-is-sha512-half-32-bytes",
+      "pass": true
+    },
+    {
+      "case": "id-first-half-of-sha512",
+      "pass": true
+    },
+    {
+      "case": "id-name-sensitive",
+      "pass": true
+    },
+    {
+      "case": "id-fix-prefix-changes-id",
+      "pass": true
+    },
+    {
+      "case": "id-deterministic",
+      "pass": true
+    },
+    {
+      "case": "register-yes-defaultno",
+      "pass": true
+    },
+    {
+      "case": "register-yes-defaultyes",
+      "pass": true
+    },
+    {
+      "case": "register-no-defaultno",
+      "pass": true
+    },
+    {
+      "case": "register-no-defaultyes-rejected",
+      "pass": true
+    },
+    {
+      "case": "register-no-obsolete-rejected",
+      "pass": true
+    },
+    {
+      "case": "register-duplicate-rejected",
+      "pass": true
+    },
+    {
+      "case": "register-capacity-exceeded",
+      "pass": true
+    },
+    {
+      "case": "register-at-capacity-ok",
+      "pass": true
+    },
+    {
+      "case": "register-after-readonly-rejected",
+      "pass": true
+    },
+    {
+      "case": "retire-registers-yes-obsolete",
+      "pass": true
+    },
+    {
+      "case": "all-supported-class",
+      "pass": true
+    },
+    {
+      "case": "all-unsupported-class",
+      "pass": true
+    },
+    {
+      "case": "all-obsolete-is-retired-class",
+      "pass": true
+    },
+    {
+      "case": "all-retired-is-retired-class",
+      "pass": true
+    },
+    {
+      "case": "supported-map-excludes-unsupported",
+      "pass": true
+    },
+    {
+      "case": "supported-map-includes-obsolete",
+      "pass": true
+    },
+    {
+      "case": "supported-map-includes-retired",
+      "pass": true
+    },
+    {
+      "case": "up-votes-count-defaultyes-only",
+      "pass": true
+    },
+    {
+      "case": "down-votes-count-rest-of-supported",
+      "pass": true
+    },
+    {
+      "case": "counters-sum-to-supported",
+      "pass": true
+    },
+    {
+      "case": "get-registered-known",
+      "pass": true
+    },
+    {
+      "case": "get-registered-unknown-none",
+      "pass": true
+    },
+    {
+      "case": "index-registration-order",
+      "pass": true
+    },
+    {
+      "case": "index-round-trip",
+      "pass": true
+    },
+    {
+      "case": "index-unknown-id-logic-error",
+      "pass": true
+    },
+    {
+      "case": "index-out-of-range-logic-error",
+      "pass": true
+    },
+    {
+      "case": "name-known",
+      "pass": true
+    },
+    {
+      "case": "name-unknown-is-hex-not-error",
+      "pass": true
+    },
+    {
+      "case": "supported-not-enabled-without-ledger",
+      "pass": true
+    },
+    {
+      "case": "enabled-via-ledger-set",
+      "pass": true
+    },
+    {
+      "case": "enabled-via-preset",
+      "pass": true
+    },
+    {
+      "case": "unsupported-id-enabled-if-in-ledger-set",
+      "pass": true
+    },
+    {
+      "case": "nft-v11-implies-v1",
+      "pass": true
+    },
+    {
+      "case": "nft-v11-implies-fix-neg-offer",
+      "pass": true
+    },
+    {
+      "case": "lifecycle-released-yes-to-no-forbidden",
+      "pass": true
+    },
+    {
+      "case": "lifecycle-obsolete-and-retired-removal",
+      "pass": true
+    }
+  ],
+  "total": 54
+}
