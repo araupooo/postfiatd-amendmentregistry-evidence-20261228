@@ -1,0 +1,24 @@
+Clean-copy rerun transcript (2026-12-27)
+========================================
+$ cp -r pack-amendmentregistry /tmp/night27-clone-amendmentregistry/pack-amendmentregistry
+$ cd /tmp/night27-clone-amendmentregistry/pack-amendmentregistry/evidence/2026-12-27-amendmentregistry
+$ python3 harness/model.py --json-out /tmp/night27-clone-amendmentregistry/harness.json \
+    --log-out /tmp/night27-clone-amendmentregistry/harness.log
+harness_exit=0
+passed 54/54
+digest sha256:0aca5dfc59115a1948715064b56d4002620b0e7124ff5c42b5d20f3617e6334b
+
+$ cmp logs/harness.json /tmp/night27-clone-amendmentregistry/harness.json
+json_byte_identical
+$ cmp logs/harness.log /tmp/night27-clone-amendmentregistry/harness.log
+log_byte_identical
+$ sha256sum logs/harness.json /tmp/night27-clone-amendmentregistry/harness.json \
+    logs/harness.log /tmp/night27-clone-amendmentregistry/harness.log
+9130c04d4cb837540af3c7b4a4246c325b48b5d15636d3522af995b071d2fe2e  logs/harness.json
+9130c04d4cb837540af3c7b4a4246c325b48b5d15636d3522af995b071d2fe2e  /tmp/night27-clone-amendmentregistry/harness.json
+6bd83aad275074527dfa276352b668462253d340f5773f8570e35183deffd7ed  logs/harness.log
+6bd83aad275074527dfa276352b668462253d340f5773f8570e35183deffd7ed  /tmp/night27-clone-amendmentregistry/harness.log
+
+Result: harness output is deterministic; clean-copy rerun is
+byte-identical to the packaged logs. The harness is a synthetic
+stdlib model and does not execute postfiatd.
